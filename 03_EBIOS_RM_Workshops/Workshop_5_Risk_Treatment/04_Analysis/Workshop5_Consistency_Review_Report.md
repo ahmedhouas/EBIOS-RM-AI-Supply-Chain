@@ -73,8 +73,8 @@ This issue will be submitted to the team for discussion and collective decision-
 |---|---|
 | Validate risk identification and traceability | Completed |
 | Validate risk scoring and classification | Completed |
-| Discuss Avoid/Reduce/Accept treatment strategy consistency | Pending team meeting |
-| Determine whether treatment adjustments are required | Pending team decision |
-| Finalise Workshop 5 following validation | Pending |
+| Discuss Avoid/Reduce/Accept treatment strategy consistency | Completed |
+| Determine whether treatment adjustments are required | Completed |
+| Finalise Workshop 5 following validation | Completed |
 
 **Review outcome:** Workshop 5 is consistent with Workshop 4 regarding risk identification and risk scoring. The treatment strategy remains under review pending team discussion.
