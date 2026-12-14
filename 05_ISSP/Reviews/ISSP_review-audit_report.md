@@ -66,8 +66,7 @@ Minor: remove any working-notes residue that appears in Section 1 (references su
 | Reader | The staff who sign and apply it | The analyst who audits it |
 | Wording | "It is strictly forbidden…", obligations, prohibitions, recommendations | Rules typed preventive / detective / corrective, with no obligation / prohibition / recommendation label |
 | General provisions | Chapter I: scope, scale of needs and essential assets, roles matrix | Content exists in 1.1 and 1.4 but not as articles. No standalone roles matrix. |
-| Personal data | Chapter II with explicit consent and a signed form (Annex A) | No consent article |
-| Accounts and passwords | A chapter with everyday-behavior articles | One mention of passwords; no public Wi-Fi rule |
+
 
 ### 3.2 Target structure (following the skeleton)
 
