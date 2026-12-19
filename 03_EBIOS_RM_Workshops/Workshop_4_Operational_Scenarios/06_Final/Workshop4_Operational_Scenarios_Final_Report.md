@@ -205,14 +205,3 @@ SS4 and SS5 (competitor, gravity G2) reach 16 because the impact criterion is Me
 ### 4. AI-specific threats
 
 The scenarios with a direct or conditional correspondence concentrate on the training data, the model registry, the model inputs and the model outputs: SS11 (data poisoning, direct model poisoning), SS12 (evasion), SS6 and SS7 (evasion, direct model poisoning), SS2 and SS3 (membership inference, model inversion, sensitive model output) and SS10 (model theft). They need AI-specific measures in addition to conventional controls, for example logging and monitoring (clause 7.5), protection of the development environment (7.6), malicious input detection and filtering (7.7) and throttling of model use (7.8).
-
-### Directions for Workshop 5
-
-- **Priority:** SS13, SS1 and SS14, then the scenarios at 27 in the order of the ranking in section 4.
-- **Administrator privileges (SS6 to SS9):** separation of duties, double approval, change history, write-once logs with a separate copy, alert on log or threshold changes, no remote administration with a single account.
-- **Data leaving the company (SS3, SS10):** control of removable media and filtering of uploads to external storage.
-- **Training pipeline (SS11):** version control, integrity checks, review of changes, validation and anomaly detection of supplier and external API data.
-- **Inputs and public services (SS2, SS12, SS13):** multi-factor authentication of customer accounts, rate limiting, protection against denial of service, input validation and monitoring of model behaviour.
-- **Ransomware and delivery data (SS1, SS14):** patching of exposed services, phishing awareness, backups, strong authentication and cross-checking of supplier, carrier and external feed data.
-
-*These are directions, not decisions: the measures are chosen and their residual risk is reassessed in Workshop 5.*
