@@ -285,15 +285,3 @@ The scenarios are listed by gravity, then by the relevance of Workshop 2. This o
 | External API providers | Considered with Suppliers (Part 2, note) | SS11, SS14 |
 
 All 5 PPCs and all 3 stakeholders to monitor appear in at least one scenario. Every retained couple of Workshop 2 is covered by one scenario.
-
-# 11. Assumptions and Open Points
-
-- The attack paths are hypotheses built from the case study and the ecosystem of section 1. They are not measured facts. The technical steps and the vulnerabilities are developed in Workshop 4.
-- The gravity scale G1 to G4 is a project assumption. It reuses the severity values of Workshop 2. The mapping from asset class to severity (C2 = 2, C3 = 3, I1 = 2, I2 = 3, D2 = 2, D3 = 3, D4 = 4) is not written in the Workshop 1 report and should be added there or confirmed by the team.
-- The gravity of SS1 is G4 because of the highest-severity rule. If the three ransomware couples are kept separate, SR6-OV9 (ER6.4) would be G3 and the other two G4.
-- The relays of each scenario depend on how the network is built. The case study does not say whether the sales website is separated from the internal network. This assumption affects the indirect paths through Clients and the Hosting service provider (SS1, SS2, SS13).
-- The insider scenarios (SS3, SS6 to SS11) have few indirect paths because the source already has the access. The DSI and the Technical Service are in the watch zone of Part 2 because they are reliable, but their exposure is the maximum, and these scenarios show the impact of a malicious insider in these two roles.
-- ER1.4 and ER7.4 have no SR/OV couple in Workshop 2, so no strategic scenario covers them. They are handled in the security baseline.
-- The external API providers are not in the stakeholders table of Part 1. They are treated with the Suppliers, as noted in Part 2, and appear in SS11 and SS14.
-- The excluded couples of Workshop 2 (including the non-malicious sources SR4 and SR8) are not part of this workshop. They stay in the security baseline and the supplier contracts, as decided in Workshop 2.
-- The retained scenarios are the input of Workshop 4 (operational scenarios).
