@@ -232,8 +232,3 @@ To deploy the 57 rules effectively, implementation is phased into four waves pri
 | A2.4 | AI registry, version control, peer review, drift monitoring, rollback & no external queries | Art. 8, 31–38, 51 | Head of Technical Service | High | Wave 2 |
 | A2.5 | Customer MFA, order API throttling & human review of unusual orders | Art. 12, 42, 43 | Website management | Medium | Wave 2 |
 | A3.1–A3.3 | Privileged MFA on repositories, physical access/NDAs, first AI red team & ISSP audit | Art. 4, 9, 11, 57 | DSI, General mgmt, Security manager | High | Wave 3 |
-
-## Defense-in-Depth & BCP Handover Notes
-
-* **Defense-in-Depth Priority:** The six Avoid-level risks (`R1.1`, `R1.2`, `R13.1`, `R13.2`, `R14.1`, `R14.2`) require layered preventive, detective, and corrective controls. Ransomware and outage detection are reinforced via extended monitoring (`Art. 23`), and post-use poisoned data triggers rollback (`Art. 34`) and quarantine (`Art. 39`/`Art. 41`).
-* **Handover to BCP Team:** Continuity articles (`Art. 52–54`) and hosting SLAs (`Art. 48`) are formally handed over to the Business Continuity Plan (PCA) team to maintain the degraded mode procedures, offline backup schemes, and redeployment tests for D4 critical assets (`EA2` Replenishment and `EA3` Orders).
